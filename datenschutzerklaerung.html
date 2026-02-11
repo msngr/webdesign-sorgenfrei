@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="de">
+
+<head>
+    <title>Datenschutzerklärung</title>
+    <meta name="robots" content="noindex">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/novi.css">
+    <link rel="stylesheet" href="css/datenschutzerklaerung.css">
+    <style type="text/css">
+        #page-loader {
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 20px 8%;
+            z-index: 9999999;
+            opacity: 0.8;
+            background: #fff;
+            transition: .3s all ease
+        }
+
+        #page-loader .page-loader-body {
+            text-align: center
+        }
+
+        #page-loader *+.cssload-wrapper {
+            margin-top: 30px
+        }
+
+        #page-loader.loaded {
+            display: none;
+            z-index: -10000
+        }
+
+        [data-x-mode=true] #page-loader {
+            display: none !important
+        }
+
+        .cssload-wrapper {
+            width: 300px;
+            max-width: 95%
+        }
+
+        .cssload-border {
+            position: relative;
+            width: 100%;
+            padding: 8px
+        }
+
+        .cssload-whitespace {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 5px;
+            margin: 0 auto
+        }
+
+        .cssload-line {
+            position: absolute;
+            width: 100%;
+            height: inherit;
+            background: linear-gradient(90deg, #04ccfc, #5fc4f8);
+            animation: cssload-slide 2s ease-in-out infinite both
+        }
+
+        @media (min-width: 768px) {
+            .cssload-wrapper {
+                width: 400px
+            }
+        }
+
+        @keyframes cssload-slide {
+            0% {
+                left: -100%
+            }
+
+            100% {
+                left: 100%
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="page-loader">
+        <div class="page-loader-body"><img src="images/Logo.png" alt="">
+            <div class="cssload-wrapper">
+                <div class="cssload-border">
+                    <div class="cssload-whitespace">
+                        <div class="cssload-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page">
+        <header class="section page-header">
+            <div class="rd-navbar-wrap">
+                <nav class="rd-navbar rd-navbar-classic novi-bg" data-layout="rd-navbar-fixed"
+                    data-sm-layout="rd-navbar-fixed" data-sm-device-layout="rd-navbar-fixed"
+                    data-md-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed"
+                    data-lg-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-static"
+                    data-xl-device-layout="rd-navbar-static" data-xl-layout="rd-navbar-static"
+                    data-stick-up-clone="false" data-md-stick-up-offset="50%" data-lg-stick-up-offset="50%"
+                    data-md-stick-up="true" data-lg-stick-up="true">
+                    <div class="rd-navbar-outer">
+                        <div class="rd-navbar-inner">
+                            <div class="rd-navbar-panel"><button class="rd-navbar-toggle"
+                                    data-rd-navbar-toggle=".rd-navbar-nav-wrap"><span></span></button>
+                                <div class="rd-navbar-brand"><a class="brand" href="/">
+                                        <div class="brand__name"><img class="brand__logo-dark" src="images/Logo.png"
+                                                alt="" width="85" height="56"></div>
+                                    </a></div>
+                            </div>
+                            <div class="rd-navbar-body">
+                                <div class="rd-navbar-aside">
+                                    <div class="rd-navbar-content-outer">
+                                        <div class="rd-navbar-content__toggle rd-navbar-static--hidden"
+                                            data-rd-navbar-toggle=".rd-navbar-content"><span></span></div>
+                                        <div class="rd-navbar-content">
+                                            <ul class="list-bordered list-inline">
+                                                <li>
+                                                    <dl class="list-terms-inline">Webdesign Sorgenfrei </dl>
+                                                </li>
+                                                <li>
+                                                    <dl class="list-terms-inline">Ihre Webseite - Unsere Verantwortung
+                                                    </dl>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="rd-navbar-nav-wrap">
+                                    <div class="rd-navbar-element">
+                                        <div class="rd-navbar-search rd-navbar-search-toggled"><button
+                                                class="rd-navbar-search-toggle"
+                                                data-rd-navbar-toggle=".rd-navbar-search"></button>
+                                            <form class="rd-search" action="suchergebnisse"
+                                                data-search-live="rd-search-results-live" method="GET">
+                                                <div class="form-wrap"><input class="form-input"
+                                                        id="rd-navbar-search-form-input" type="text" name="s"
+                                                        autocomplete="off"><label class="form-label"
+                                                        for="rd-navbar-search-form-input">Suchbegriff
+                                                        eingeben...</label></div><button class="rd-navbar-search-submit"
+                                                    type="submit"></button>
+                                                <div class="rd-search-results-live" id="rd-search-results-live"></div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                    <ul class="rd-navbar-nav raleway500 list-bordered-2">
+                                        <li><a href="/">Übersicht</a></li>
+                                        <li class="arrow rd-navbar--has-megamenu rd-navbar-submenu"><a
+                                                href="leistungen">Leistungen</a>
+                                            <ul
+                                                class="rd-navbar-megamenu rd-navbar-open-right rd-navbar-open-right rd-navbar-open-right rd-navbar-open-right">
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#UnsereTarife"><i
+                                                                class="flaticon-price-tag icon-nav"></i>Unsere
+                                                            Tarife</a></li>
+                                                    <li class="tarife dn">Basic</li>
+                                                    <li class="dn">Business</li>
+                                                    <li class="dn">Business Individual</li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#Webdesign"><i
+                                                                class="flaticon-grafikdesign icon-nav"></i>Webdesign</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webhosting"><i
+                                                                class="flaticon-cloud-hosting icon-nav"></i>Webhosting</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webwartung"><i
+                                                                class="flaticon-maintenance icon-nav"></i>Webwartung</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webpflege"><i
+                                                                class="flaticon-web-development icon-nav"></i>Webpflege</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#Monitoring"><i
+                                                                class="flaticon-instrumententafel icon-nav"></i>Monitoring</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Sicherheit"><i
+                                                                class="flaticon-protection icon-nav"></i>Sicherheit</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Rechtliches"><i
+                                                                class="flaticon-justice-scale icon-nav"></i>Rechtliches</a>
+                                                    </li>
+                                                    <li><a href="leistungen#SEO-Google"><i
+                                                                class="flaticon-browser icon-nav"></i>SEO/Google</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#E-Mail"><i
+                                                                class="flaticon-email-1 icon-nav"></i>E-Mail</a></li>
+                                                    <li><a href="leistungen#Plugins"><i
+                                                                class="flaticon-website icon-nav"></i>Plugins</a></li>
+                                                    <li><a href="leistungen#Statistik"><i
+                                                                class="flaticon-analytics icon-nav"></i>Statistik</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Unternehmenslogo"><i
+                                                                class="flaticon-image icon-nav"></i>Unternehmenslogo</a>
+                                                    </li>
+                                                </ul>
+                                            </ul>
+                                        </li>
+                                        <li><a href="terminplaner">Terminfunktion</a></li>
+                                        <li class="arrow rd-navbar--has-dropdown rd-navbar-submenu"><a
+                                                href="ueber-uns">Über uns</a>
+                                            <ul class="rd-navbar-dropdown">
+                                                <li><a href="ueber-uns#Unternehmen">Unternehmen</a></li>
+                                                <li><a href="ueber-uns#Ansprechpartner">Ansprechpartner</a></li>
+                                                <li><a
+                                                        href="ueber-uns#Zufriedenheitsgarantie">Zufriedenheitsgarantie</a>
+                                                </li>
+                                                <li><a href="ueber-uns#Mietmodell">Mietmodell</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="/#Kontakt">Kontakt</a></li>
+                                        <li><a href="/#FAQ">Fragen und Antworten</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <section style="background-color: #eff1f7"
+            class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div style="background-color: white; color: black" class="art col-sm-10">
+                        <article style="color: black" class="post-default text-gray-darker blog-post-wrap">
+                            <h2 class="bottom-line">Datenschutz­erklärung</h2>
+                            <h2>1. Datenschutz auf einen Blick</h2>
+                            <h3>Allgemeine Hinweise</h3>
+                            <p>Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren
+                                personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene
+                                Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können.
+                                Ausführliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text
+                                aufgeführten Datenschutzerklärung.</p>
+                            <h3>Datenerfassung auf dieser Website</h3>
+                            <h4>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</h4>
+                            <p>Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen
+                                Kontaktdaten können Sie dem Abschnitt „Hinweis zur Verantwortlichen Stelle“ in dieser
+                                Datenschutzerklärung entnehmen.</p>
+                            <h4>Wie erfassen wir Ihre Daten?</h4>
+                            <p>Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann
+                                es sich z.&nbsp;B. um Daten handeln, die Sie in ein Kontaktformular eingeben.</p>
+                            <p>Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website
+                                durch unsere IT-Systeme erfasst. Das sind vor allem technische Daten (z.&nbsp;B.
+                                Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Die Erfassung dieser
+                                Daten erfolgt automatisch, sobald Sie diese Website betreten.</p>
+                            <h4>Wofür nutzen wir Ihre Daten?</h4>
+                            <p>Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu
+                                gewährleisten. Andere Daten können zur Analyse Ihres Nutzerverhaltens verwendet werden.
+                            </p>
+                            <h4>Welche Rechte haben Sie bezüglich Ihrer Daten?</h4>
+                            <p>Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und Zweck
+                                Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht,
+                                die Berichtigung oder Löschung dieser Daten zu verlangen. Wenn Sie eine Einwilligung zur
+                                Datenverarbeitung erteilt haben, können Sie diese Einwilligung jederzeit für die Zukunft
+                                widerrufen. Außerdem haben Sie das Recht, unter bestimmten Umständen die Einschränkung
+                                der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Des Weiteren steht Ihnen
+                                ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.</p>
+                            <p>Hierzu sowie zu weiteren Fragen zum Thema Datenschutz können Sie sich jederzeit an uns
+                                wenden.</p>
+                            <h3>Analyse-Tools und Tools von Dritt­anbietern</h3>
+                            <p>Beim Besuch dieser Website kann Ihr Surf-Verhalten statistisch ausgewertet werden. Das
+                                geschieht vor allem mit sogenannten Analyseprogrammen.</p>
+                            <p>Detaillierte Informationen zu diesen Analyseprogrammen finden Sie in der folgenden
+                                Datenschutzerklärung.</p>
+                            <h2>2. Hosting</h2>
+                            <h3>Externes Hosting</h3>
+                            <p>Diese Website wird bei einem externen Dienstleister gehostet (Hoster). Die
+                                personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern
+                                des Hosters gespeichert. Hierbei kann es sich v. a. um IP-Adressen, Kontaktanfragen,
+                                Meta- und Kommunikationsdaten, Vertragsdaten, Kontaktdaten, Namen, Websitezugriffe und
+                                sonstige Daten, die über eine Website generiert werden, handeln.</p>
+                            <p>Der Einsatz des Hosters erfolgt zum Zwecke der Vertragserfüllung gegenüber unseren
+                                potenziellen und bestehenden Kunden (Art. 6 Abs. 1 lit. b DSGVO) und im Interesse einer
+                                sicheren, schnellen und effizienten Bereitstellung unseres Online-Angebots durch einen
+                                professionellen Anbieter (Art. 6 Abs. 1 lit. f DSGVO). Sofern eine entsprechende
+                                Einwilligung abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage von
+                                Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TTDSG, soweit die Einwilligung die
+                                Speicherung von Cookies oder den Zugriff auf Informationen im Endgerät des Nutzers
+                                (z.&nbsp;B. Device-Fingerprinting) im Sinne des TTDSG umfasst. Die Einwilligung ist
+                                jederzeit widerrufbar.</p>
+                            <p>Unser Hoster wird Ihre Daten nur insoweit verarbeiten, wie dies zur Erfüllung seiner
+                                Leistungspflichten erforderlich ist und unsere Weisungen in Bezug auf diese Daten
+                                befolgen.</p>
+                            <p>Wir setzen folgenden Hoster ein:</p>
+                            <p>webgo GmbH<br> Heidenkampsweg 81<br> 20097 Hamburg</p>
+                            <h4>Auftragsverarbeitung</h4>
+                            <p>Wir haben einen Vertrag über Auftragsverarbeitung (AVV) mit dem oben genannten Anbieter
+                                geschlossen. Hierbei handelt es sich um einen datenschutzrechtlich vorgeschriebenen
+                                Vertrag, der gewährleistet, dass dieser die personenbezogenen Daten unserer
+                                Websitebesucher nur nach unseren Weisungen und unter Einhaltung der DSGVO verarbeitet.
+                            </p>
+                            <h2>3. Allgemeine Hinweise und Pflicht­informationen</h2>
+                            <h3>Datenschutz</h3>
+                            <p>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir
+                                behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen
+                                Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p>
+                            <p>Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben.
+                                Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden können.
+                                Die vorliegende Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir
+                                sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht.</p>
+                            <p>Wir weisen darauf hin, dass die Datenübertragung im Internet (z.&nbsp;B. bei der
+                                Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der
+                                Daten vor dem Zugriff durch Dritte ist nicht möglich.</p>
+                            <h3>Hinweis zur verantwortlichen Stelle</h3>
+                            <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
+                            <p>Webdesign Sorgenfrei<br> Sergej Maisinger<br> Schulstraße 41<br> 63654 Büdingen</p>
+                            <p>Telefon: +49 (0) 6041 22 999 00</p><img style="padding-bottom: 5px"
+                                src="images/e-mail-weiss.jpg" loading="lazy"
+                                alt="Hinweis für Menschen mit Sehbehinderung: Unsere E-Mail lautet: kontakt Ätt webdesign Bindestrich sorgenfrei Punkt de"
+                                height="17" width="307">
+                            <p>Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder
+                                gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen
+                                Daten (z.&nbsp;B. Namen, E-Mail-Adressen o. Ä.) entscheidet.</p>
+                            <h3>Speicherdauer</h3>
+                            <p>Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt
+                                wurde, verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die
+                                Datenverarbeitung entfällt. Wenn Sie ein berechtigtes Löschersuchen geltend machen oder
+                                eine Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gelöscht, sofern
+                                wir keine anderen rechtlich zulässigen Gründe für die Speicherung Ihrer
+                                personenbezogenen Daten haben (z.&nbsp;B. steuer- oder handelsrechtliche
+                                Aufbewahrungsfristen); im letztgenannten Fall erfolgt die Löschung nach Fortfall dieser
+                                Gründe.</p>
+                            <h3>Allgemeine Hinweise zu den Rechtsgrundlagen der Datenverarbeitung auf dieser Website
+                            </h3>
+                            <p>Sofern Sie in die Datenverarbeitung eingewilligt haben, verarbeiten wir Ihre
+                                personenbezogenen Daten auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO bzw. Art. 9 Abs. 2
+                                lit. a DSGVO, sofern besondere Datenkategorien nach Art. 9 Abs. 1 DSGVO verarbeitet
+                                werden. Sofern Sie in die Speicherung von Cookies oder in den Zugriff auf Informationen
+                                in Ihr Endgerät (z.&nbsp;B. via Device-Fingerprinting) eingewilligt haben, erfolgt die
+                                Datenverarbeitung zusätzlich auf Grundlage von § 25 Abs. 1 TTDSG. Die Einwilligung ist
+                                jederzeit widerrufbar. Sind Ihre Daten zur Vertragserfüllung oder zur Durchführung
+                                vorvertraglicher Maßnahmen erforderlich, verarbeiten wir Ihre Daten auf Grundlage des
+                                Art. 6 Abs. 1 lit. b DSGVO. Des Weiteren verarbeiten wir Ihre Daten, sofern diese zur
+                                Erfüllung einer rechtlichen Verpflichtung erforderlich sind auf Grundlage von Art. 6
+                                Abs. 1 lit. c DSGVO. Die Datenverarbeitung kann ferner auf Grundlage unseres
+                                berechtigten Interesses nach Art. 6 Abs. 1 lit. f DSGVO erfolgen. Über die jeweils im
+                                Einzelfall einschlägigen Rechtsgrundlagen wird in den folgenden Absätzen dieser
+                                Datenschutzerklärung informiert.</p>
+                            <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3>
+                            <p>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich.
+                                Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit
+                                der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.</p>
+                            <h3>Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung
+                                (Art. 21 DSGVO)</h3>
+                            <p>WENN DIE DATENVERARBEITUNG AUF GRUNDLAGE VON ART. 6 ABS. 1 LIT. E ODER F DSGVO ERFOLGT,
+                                HABEN SIE JEDERZEIT DAS RECHT, AUS GRÜNDEN, DIE SICH AUS IHRER BESONDEREN SITUATION
+                                ERGEBEN, GEGEN DIE VERARBEITUNG IHRER PERSONENBEZOGENEN DATEN WIDERSPRUCH EINZULEGEN;
+                                DIES GILT AUCH FÜR EIN AUF DIESE BESTIMMUNGEN GESTÜTZTES PROFILING. DIE JEWEILIGE
+                                RECHTSGRUNDLAGE, AUF DENEN EINE VERARBEITUNG BERUHT, ENTNEHMEN SIE DIESER
+                                DATENSCHUTZERKLÄRUNG. WENN SIE WIDERSPRUCH EINLEGEN, WERDEN WIR IHRE BETROFFENEN
+                                PERSONENBEZOGENEN DATEN NICHT MEHR VERARBEITEN, ES SEI DENN, WIR KÖNNEN ZWINGENDE
+                                SCHUTZWÜRDIGE GRÜNDE FÜR DIE VERARBEITUNG NACHWEISEN, DIE IHRE INTERESSEN, RECHTE UND
+                                FREIHEITEN ÜBERWIEGEN ODER DIE VERARBEITUNG DIENT DER GELTENDMACHUNG, AUSÜBUNG ODER
+                                VERTEIDIGUNG VON RECHTSANSPRÜCHEN (WIDERSPRUCH NACH ART. 21 ABS. 1 DSGVO).</p>
+                            <p>WERDEN IHRE PERSONENBEZOGENEN DATEN VERARBEITET, UM DIREKTWERBUNG ZU BETREIBEN, SO HABEN
+                                SIE DAS RECHT, JEDERZEIT WIDERSPRUCH GEGEN DIE VERARBEITUNG SIE BETREFFENDER
+                                PERSONENBEZOGENER DATEN ZUM ZWECKE DERARTIGER WERBUNG EINZULEGEN; DIES GILT AUCH FÜR DAS
+                                PROFILING, SOWEIT ES MIT SOLCHER DIREKTWERBUNG IN VERBINDUNG STEHT. WENN SIE
+                                WIDERSPRECHEN, WERDEN IHRE PERSONENBEZOGENEN DATEN ANSCHLIESSEND NICHT MEHR ZUM ZWECKE
+                                DER DIREKTWERBUNG VERWENDET (WIDERSPRUCH NACH ART. 21 ABS. 2 DSGVO).</p>
+                            <h3>Beschwerde­recht bei der zuständigen Aufsichts­behörde</h3>
+                            <p>Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei
+                                einer Aufsichtsbehörde, insbesondere in dem Mitgliedstaat ihres gewöhnlichen
+                                Aufenthalts, ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes zu. Das
+                                Beschwerderecht besteht unbeschadet anderweitiger verwaltungsrechtlicher oder
+                                gerichtlicher Rechtsbehelfe.</p>
+                            <h3>Recht auf Daten­übertrag­barkeit</h3>
+                            <p>Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung
+                                eines Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem
+                                gängigen, maschinenlesbaren Format aushändigen zu lassen. Sofern Sie die direkte
+                                Übertragung der Daten an einen anderen Verantwortlichen verlangen, erfolgt dies nur,
+                                soweit es technisch machbar ist.</p>
+                            <h3>SSL- bzw. TLS-Verschlüsselung</h3>
+                            <p>Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher
+                                Inhalte, wie zum Beispiel Bestellungen oder Anfragen, die Sie an uns als Seitenbetreiber
+                                senden, eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie
+                                daran, dass die Adresszeile des Browsers von „http://“ auf „https://“ wechselt und an
+                                dem Schloss-Symbol in Ihrer Browserzeile.</p>
+                            <p>Wenn die SSL- bzw. TLS-Verschlüsselung aktiviert ist, können die Daten, die Sie an uns
+                                übermitteln, nicht von Dritten mitgelesen werden.</p>
+                            <h3>Auskunft, Löschung und Berichtigung</h3>
+                            <p>Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf
+                                unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft
+                                und Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung
+                                oder Löschung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema personenbezogene
+                                Daten können Sie sich jederzeit an uns wenden.</p>
+                            <h3>Recht auf Einschränkung der Verarbeitung</h3>
+                            <p>Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu
+                                verlangen. Hierzu können Sie sich jederzeit an uns wenden. Das Recht auf Einschränkung
+                                der Verarbeitung besteht in folgenden Fällen:</p>
+                            <ul>
+                                <li>Wenn Sie die Richtigkeit Ihrer bei uns gespeicherten personenbezogenen Daten
+                                    bestreiten, benötigen wir in der Regel Zeit, um dies zu überprüfen. Für die Dauer
+                                    der Prüfung haben Sie das Recht, die Einschränkung der Verarbeitung Ihrer
+                                    personenbezogenen Daten zu verlangen.</li>
+                                <li>Wenn die Verarbeitung Ihrer personenbezogenen Daten unrechtmäßig geschah/geschieht,
+                                    können Sie statt der Löschung die Einschränkung der Datenverarbeitung verlangen.
+                                </li>
+                                <li>Wenn wir Ihre personenbezogenen Daten nicht mehr benötigen, Sie sie jedoch zur
+                                    Ausübung, Verteidigung oder Geltendmachung von Rechtsansprüchen benötigen, haben Sie
+                                    das Recht, statt der Löschung die Einschränkung der Verarbeitung Ihrer
+                                    personenbezogenen Daten zu verlangen.</li>
+                                <li>Wenn Sie einen Widerspruch nach Art. 21 Abs. 1 DSGVO eingelegt haben, muss eine
+                                    Abwägung zwischen Ihren und unseren Interessen vorgenommen werden. Solange noch
+                                    nicht feststeht, wessen Interessen überwiegen, haben Sie das Recht, die
+                                    Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.</li>
+                            </ul>
+                            <p>Wenn Sie die Verarbeitung Ihrer personenbezogenen Daten eingeschränkt haben, dürfen diese
+                                Daten – von ihrer Speicherung abgesehen – nur mit Ihrer Einwilligung oder zur
+                                Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der
+                                Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines
+                                wichtigen öffentlichen Interesses der Europäischen Union oder eines Mitgliedstaats
+                                verarbeitet werden.</p>
+                            <h3>Widerspruch gegen Werbe-E-Mails</h3>
+                            <p>Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten zur
+                                Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien
+                                wird hiermit widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich
+                                rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa
+                                durch Spam-E-Mails, vor.</p>
+                            <h2>4. Datenerfassung auf dieser Website</h2>
+                            <h3>Server-Log-Dateien</h3>
+                            <p>Der Provider der Seiten erhebt und speichert automatisch Informationen in so genannten
+                                Server-Log-Dateien, die Ihr Browser automatisch an uns übermittelt. Dies sind:</p>
+                            <ul>
+                                <li>Browsertyp und Browserversion</li>
+                                <li>verwendetes Betriebssystem</li>
+                                <li>Referrer URL</li>
+                                <li>Hostname des zugreifenden Rechners</li>
+                                <li>Uhrzeit der Serveranfrage</li>
+                                <li>IP-Adresse</li>
+                            </ul>
+                            <p>Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen.</p>
+                            <p>Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der
+                                Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien
+                                Darstellung und der Optimierung seiner Website – hierzu müssen die Server-Log-Files
+                                erfasst werden.</p>
+                            <h3>Kontaktformular</h3>
+                            <p>Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem
+                                Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung
+                                der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben
+                                wir nicht ohne Ihre Einwilligung weiter.</p>
+                            <p>Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO,
+                                sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung
+                                vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die
+                                Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns
+                                gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6
+                                Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.</p>
+                            <p>Die von Ihnen im Kontaktformular eingegebenen Daten verbleiben bei uns, bis Sie uns zur
+                                Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die
+                                Datenspeicherung entfällt (z.&nbsp;B. nach abgeschlossener Bearbeitung Ihrer Anfrage).
+                                Zwingende gesetzliche Bestimmungen – insbesondere Aufbewahrungsfristen – bleiben
+                                unberührt.</p>
+                            <h3>Anfrage per E-Mail oder Telefon</h3>
+                            <p>Wenn Sie uns per E-Mail oder Telefon kontaktieren, wird Ihre Anfrage inklusive aller
+                                daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung
+                                Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne
+                                Ihre Einwilligung weiter.</p>
+                            <p>Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO,
+                                sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung
+                                vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die
+                                Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns
+                                gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6
+                                Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.</p>
+                            <p>Die von Ihnen an uns per Kontaktanfragen übersandten Daten verbleiben bei uns, bis Sie
+                                uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck
+                                für die Datenspeicherung entfällt (z.&nbsp;B. nach abgeschlossener Bearbeitung Ihres
+                                Anliegens). Zwingende gesetzliche Bestimmungen – insbesondere gesetzliche
+                                Aufbewahrungsfristen – bleiben unberührt.</p>
+                            <h3>eTermin</h3>
+                            <p>Auf unserer Website haben Sie die Möglichkeit, Termine mit uns zu vereinbaren. Für die
+                                Terminbuchung nutzen wir eTermin. Anbieter ist die eTermin GmbH, Im Wiesengrund 8, 8304
+                                Wallisellen, Schweiz (nachfolgend „eTermin“).</p>
+                            <p>Zum Zweck der Terminbuchung geben Sie die abgefragten Daten und den Wunschtermin in die
+                                dafür vorgesehene Maske ein. Die eingegebenen Daten werden für die Planung, Durchführung
+                                und ggf. für die Nachbereitung des Termins verwendet. Ferner erfasst eTermin Logfiles
+                                (Anzahl und Zeitpunkt der Seitenaufrufe, Browser, Browserversion und Betriebssystem
+                                sowie eine anonymisierte IP-Adresse).</p>
+                            <p>Die Termindaten werden für uns auf den Servern von eTermin gespeichert, dessen
+                                Datenschutzerklärung Sie hier einsehen können: <a
+                                    href="https://www.etermin.net/online-terminbuchung-datenschutz" target="_blank"
+                                    rel="noopener noreferrer">https://www.etermin.net/online-terminbuchung-datenschutz</a>.
+                            </p>
+                            <p>Die von Ihnen eingegebenen Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern,
+                                Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung
+                                entfällt. Zwingende gesetzliche Bestimmungen – insbesondere Aufbewahrungsfristen –
+                                bleiben unberührt.</p>
+                            <p>Rechtsgrundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. f DSGVO. Der
+                                Websitebetreiber hat ein berechtigtes Interesse an einer möglichst unkomplizierten
+                                Terminvereinbarung mit Interessenten und Kunden. Sofern eine entsprechende Einwilligung
+                                abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1
+                                lit. a DSGVO und § 25 Abs. 1 TTDSG, soweit die Einwilligung die Speicherung von Cookies
+                                oder den Zugriff auf Informationen im Endgerät des Nutzers (z.&nbsp;B.
+                                Device-Fingerprinting) im Sinne des TTDSG umfasst. Die Einwilligung ist jederzeit
+                                widerrufbar.</p>
+                            <h4>Auftragsverarbeitung</h4>
+                            <p>Wir haben einen Vertrag über Auftragsverarbeitung (AVV) mit dem oben genannten Anbieter
+                                geschlossen. Hierbei handelt es sich um einen datenschutzrechtlich vorgeschriebenen
+                                Vertrag, der gewährleistet, dass dieser die personenbezogenen Daten unserer
+                                Websitebesucher nur nach unseren Weisungen und unter Einhaltung der DSGVO verarbeitet.
+                            </p>
+                            <h2>5. eCommerce und Zahlungs­anbieter</h2>
+                            <h3>Verarbeiten von Daten (Kunden- und Vertragsdaten)</h3>
+                            <p>Wir erheben, verarbeiten und nutzen personenbezogene Daten nur, soweit sie für die
+                                Begründung, inhaltliche Ausgestaltung oder Änderung des Rechtsverhältnisses erforderlich
+                                sind (Bestandsdaten). Dies erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, der die
+                                Verarbeitung von Daten zur Erfüllung eines Vertrags oder vorvertraglicher Maßnahmen
+                                gestattet. Personenbezogene Daten über die Inanspruchnahme dieser Website
+                                (Nutzungsdaten) erheben, verarbeiten und nutzen wir nur, soweit dies erforderlich ist,
+                                um dem Nutzer die Inanspruchnahme des Dienstes zu ermöglichen oder abzurechnen.</p>
+                            <p>Die erhobenen Kundendaten werden nach Abschluss des Auftrags oder Beendigung der
+                                Geschäftsbeziehung gelöscht. Gesetzliche Aufbewahrungsfristen bleiben unberührt.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="section footer-modern context-dark">
+            <div class="footer-modern__main bg-gray-3 novi-bg novi-bg-img"
+                style="background-image: linear-gradient(360deg, rgb(50, 60, 71) 3%, rgb(79, 95, 112) 100%);">
+                <div class="container">
+                    <div
+                        class="row row-50 justify-content-sm-center justify-content-md-start justify-content-lg-between">
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Pflichtbewusst</p>
+                            <div><img class="fr1" src="images/Zufriedenheitsgarantie_Logo.png" loading="lazy"></div>
+                            <div><img class="fr2" src="images/SSL.png" loading="lazy"></div>
+                        </div>
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Nachhaltig</p>
+                            <div><img class="fr1eco" src="images/klimaneutrales_hosting.png" loading="lazy"></div>
+                            <div><img class="fr2" src="images/serverstandort.png" loading="lazy"></div>
+                        </div>
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Rechtskonform</p>
+                            <div><img class="fr1" src="images/DSGVO_konform_Logo.png" loading="lazy"></div>
+                            <div><img class="fr2" src="images/erecht24.png" loading="lazy"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-default__aside bg-gray-5 novi-bg novi-bg-img">
+                <div class="container">
+                    <div class="footer-default__aside-inner">
+                        <p class="rights"><span>©&nbsp; </span><span
+                                class="copyright-year">2021</span><span>&nbsp;Webdesign Sorgenfrei &nbsp;|
+                                &nbsp;Ihre&nbsp;Webseite&nbsp;-&nbsp;Unsere&nbsp;Verantwortung</span></p>
+                        <ul class="list-separated list-inline"><a href="pdf/Fragebogen"
+                                style="                      text-decoration: underline">Fragebogen</a>&nbsp; |&nbsp; <a
+                                href="pdf/AGB" style="                      text-decoration: underline">AGB</a>&nbsp;
+                            |&nbsp; <a href="datenschutzerklaerung"
+                                style="                      text-decoration: underline">Datenschutzerklärung</a>&nbsp;&nbsp;|&nbsp;<a
+                                href="impressum" style="                      text-decoration: underline">Impressum</a>
+                            <li></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="termin-buchen-button"><a href="/#etifr" class="termin-buchen">Termin buchen</a></div>
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

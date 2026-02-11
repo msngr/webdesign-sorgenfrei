@@ -1,0 +1,110 @@
+@font-face {
+    font-family: "flaticon";
+    src: url("./flaticon.ttf?8560441403844e00d56f6643a6c4ec1a") format("truetype"),
+url("./flaticon.woff?8560441403844e00d56f6643a6c4ec1a") format("woff"),
+url("./flaticon.woff2?8560441403844e00d56f6643a6c4ec1a") format("woff2"),
+url("./flaticon.eot?8560441403844e00d56f6643a6c4ec1a#iefix") format("embedded-opentype"),
+url("./flaticon.svg?8560441403844e00d56f6643a6c4ec1a#flaticon") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-search-interface-symbol:before {
+    content: "\f101";
+}
+.flaticon-up-arrow:before {
+    content: "\f102";
+}
+.flaticon-plus:before {
+    content: "\f103";
+}
+.flaticon-minus:before {
+    content: "\f104";
+}
+.flaticon-email:before {
+    content: "\f105";
+}
+.flaticon-check:before {
+    content: "\f106";
+}
+.flaticon-price-tag:before {
+    content: "\f107";
+}
+.flaticon-quotation:before {
+    content: "\f108";
+}
+.flaticon-rent:before {
+    content: "\f109";
+}
+.flaticon-review:before {
+    content: "\f10a";
+}
+.flaticon-callcenter:before {
+    content: "\f10b";
+}
+.flaticon-work-from-home:before {
+    content: "\f10c";
+}
+.flaticon-faq:before {
+    content: "\f10d";
+}
+.flaticon-news:before {
+    content: "\f10e";
+}
+.flaticon-news-1:before {
+    content: "\f10f";
+}
+.flaticon-watch:before {
+    content: "\f110";
+}
+.flaticon-eye:before {
+    content: "\f111";
+}
+.flaticon-wifi:before {
+    content: "\f112";
+}
+.flaticon-website:before {
+    content: "\f113";
+}
+.flaticon-email-1:before {
+    content: "\f114";
+}
+.flaticon-image:before {
+    content: "\f115";
+}
+.flaticon-browser:before {
+    content: "\f116";
+}
+.flaticon-analytics:before {
+    content: "\f117";
+}
+.flaticon-justice-scale:before {
+    content: "\f118";
+}
+.flaticon-protection:before {
+    content: "\f119";
+}
+.flaticon-web-development:before {
+    content: "\f11a";
+}
+.flaticon-maintenance:before {
+    content: "\f11b";
+}
+.flaticon-cloud-hosting:before {
+    content: "\f11c";
+}
+.flaticon-grafikdesign:before {
+    content: "\f11d";
+}
+.flaticon-instrumententafel:before {
+    content: "\f11e";
+}

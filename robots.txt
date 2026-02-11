@@ -1,0 +1,47 @@
+User-agent: *
+Sitemap: https://www.webdesign-sorgenfrei.de/sitemap.xml
+
+User-agent: *
+Disallow: /impressum
+Disallow: /datenschutzerklaerung
+Disallow: /suchergebnisse
+Disallow: /AGB
+Disallow: /cms
+Disallow: /Fragebogen
+Disallow: /images/
+Disallow: /pdf/
+Disallow: /bat/
+Disallow: /php/
+Disallow: /js/
+Disallow: /css/
+Disallow: /fonts/
+Disallow: /uploads/
+Disallow: /cms/
+Disallow: /backup/
+
+User-agent: Googlebot-Image
+Disallow: /
+
+User-agent: AdsBot-Google
+Disallow: /
+
+User-agent: Googlebot-News
+Disallow: /
+
+User-agent: Googlebot-Video
+Disallow: /
+
+User-agent: Mediapartners-Google
+Disallow: /
+
+User-agent: Mediapartners
+Disallow: /
+
+User-Agent: *
+Crawl-Delay: 10
+
+User-agent: *
+Disallow: /*.gif$
+Disallow: /*.jpeg$
+Disallow: /*.jpg$
+Disallow: /*.png$

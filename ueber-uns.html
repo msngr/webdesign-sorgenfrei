@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="de">
+
+<head>
+    <title>Über uns</title>
+    <meta name="author" content="Webdesign Sorgenfrei Sergej Maisinger">
+    <meta name="description"
+        content="Webdesign Sorgenfrei ist ein junges Unternehmen und Ihr Partner für optimal betreute, moderne Unternehmenswebseiten.">
+    <meta name="keywords"
+        content="Webdesign Sorgenfrei, Webseite, B&uuml;dingen, Webentwicklung, Webseite erstellen lassen, Webseite mieten Sergej Maisinger">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/novi.css">
+    <style type="text/css">
+        #page-loader {
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 20px 8%;
+            z-index: 9999999;
+            opacity: 0.8;
+            background: #fff;
+            transition: .3s all ease
+        }
+
+        #page-loader .page-loader-body {
+            text-align: center
+        }
+
+        #page-loader *+.cssload-wrapper {
+            margin-top: 30px
+        }
+
+        #page-loader.loaded {
+            display: none;
+            z-index: -10000
+        }
+
+        [data-x-mode=true] #page-loader {
+            display: none !important
+        }
+
+        .cssload-wrapper {
+            width: 300px;
+            max-width: 95%
+        }
+
+        .cssload-border {
+            position: relative;
+            width: 100%;
+            padding: 8px
+        }
+
+        .cssload-whitespace {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 5px;
+            margin: 0 auto
+        }
+
+        .cssload-line {
+            position: absolute;
+            width: 100%;
+            height: inherit;
+            background: linear-gradient(90deg, #04ccfc, #5fc4f8);
+            animation: cssload-slide 2s ease-in-out infinite both
+        }
+
+        @media (min-width: 768px) {
+            .cssload-wrapper {
+                width: 400px
+            }
+        }
+
+        @keyframes cssload-slide {
+            0% {
+                left: -100%
+            }
+
+            100% {
+                left: 100%
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="page-loader">
+        <div class="page-loader-body"><img src="images/Logo.png" alt="">
+            <div class="cssload-wrapper">
+                <div class="cssload-border">
+                    <div class="cssload-whitespace">
+                        <div class="cssload-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page">
+        <header class="section page-header">
+            <div class="rd-navbar-wrap">
+                <nav class="rd-navbar rd-navbar-classic novi-bg" data-layout="rd-navbar-fixed"
+                    data-sm-layout="rd-navbar-fixed" data-sm-device-layout="rd-navbar-fixed"
+                    data-md-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed"
+                    data-lg-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-static"
+                    data-xl-device-layout="rd-navbar-static" data-xl-layout="rd-navbar-static"
+                    data-stick-up-clone="false" data-md-stick-up-offset="50%" data-lg-stick-up-offset="50%"
+                    data-md-stick-up="true" data-lg-stick-up="true">
+                    <div class="rd-navbar-outer">
+                        <div class="rd-navbar-inner">
+                            <div class="rd-navbar-panel"><button class="rd-navbar-toggle"
+                                    data-rd-navbar-toggle=".rd-navbar-nav-wrap" aria-label="Menü"><span></span></button>
+                                <div class="rd-navbar-brand"><a class="brand" href="/" aria-label="Startseite">
+                                        <div class="brand__name"><img class="brand__logo-dark" src="images/Logo.png"
+                                                alt="" width="85" height="56"></div>
+                                    </a></div>
+                            </div>
+                            <div class="rd-navbar-body">
+                                <div class="rd-navbar-aside">
+                                    <div class="rd-navbar-content-outer">
+                                        <div class="rd-navbar-content__toggle rd-navbar-static--hidden"
+                                            data-rd-navbar-toggle=".rd-navbar-content"><span></span></div>
+                                        <div class="rd-navbar-content">
+                                            <ul class="list-bordered list-inline">
+                                                <li>
+                                                    <dl class="list-terms-inline">Webdesign Sorgenfrei </dl>
+                                                </li>
+                                                <li>
+                                                    <dl class="list-terms-inline">Ihre Webseite - Unsere Verantwortung
+                                                    </dl>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="rd-navbar-nav-wrap">
+                                    <div class="rd-navbar-element">
+                                        <div class="rd-navbar-search rd-navbar-search-toggled"><button
+                                                class="rd-navbar-search-toggle"
+                                                data-rd-navbar-toggle=".rd-navbar-search"></button>
+                                            <form class="rd-search" action="suchergebnisse"
+                                                data-search-live="rd-search-results-live" method="GET">
+                                                <div class="form-wrap"><input class="form-input"
+                                                        id="rd-navbar-search-form-input" type="text" name="s"
+                                                        autocomplete="off"><label class="form-label"
+                                                        for="rd-navbar-search-form-input">Suchbegriff
+                                                        eingeben...</label></div><button class="rd-navbar-search-submit"
+                                                    type="submit"></button>
+                                                <div class="rd-search-results-live" id="rd-search-results-live"></div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                    <ul class="rd-navbar-nav  list-bordered-2">
+                                        <li><a href="/">Übersicht</a></li>
+                                        <li class="arrow rd-navbar--has-megamenu rd-navbar-submenu"><a
+                                                href="leistungen">Leistungen</a>
+                                            <ul
+                                                class="rd-navbar-megamenu rd-navbar-open-right rd-navbar-open-right rd-navbar-open-right rd-navbar-open-right">
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#UnsereTarife"><i
+                                                                class="flaticon-price-tag icon-nav"></i>Unsere
+                                                            Tarife</a></li>
+                                                    <li class="tarife dn">Basic</li>
+                                                    <li class="dn">Business</li>
+                                                    <li class="dn">Business Individual</li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#Webdesign"><i
+                                                                class="flaticon-grafikdesign icon-nav"></i>Webdesign</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webhosting"><i
+                                                                class="flaticon-cloud-hosting icon-nav"></i>Webhosting</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webwartung"><i
+                                                                class="flaticon-maintenance icon-nav"></i>Webwartung</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webpflege"><i
+                                                                class="flaticon-web-development icon-nav"></i>Webpflege</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#Monitoring"><i
+                                                                class="flaticon-instrumententafel icon-nav"></i>Monitoring</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Sicherheit"><i
+                                                                class="flaticon-protection icon-nav"></i>Sicherheit</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Rechtliches"><i
+                                                                class="flaticon-justice-scale icon-nav"></i>Rechtliches</a>
+                                                    </li>
+                                                    <li><a href="leistungen#SEO-Google"><i
+                                                                class="flaticon-browser icon-nav"></i>SEO/Google</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#E-Mail"><i
+                                                                class="flaticon-email-1 icon-nav"></i>E-Mail</a></li>
+                                                    <li><a href="leistungen#Plugins"><i
+                                                                class="flaticon-website icon-nav"></i>Plugins</a></li>
+                                                    <li><a href="leistungen#Statistik"><i
+                                                                class="flaticon-analytics icon-nav"></i>Statistik</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Unternehmenslogo"><i
+                                                                class="flaticon-image icon-nav"></i>Unternehmenslogo</a>
+                                                    </li>
+                                                </ul>
+                                            </ul>
+                                        </li>
+                                        <li><a href="terminplaner">Terminfunktion</a></li>
+                                        <li class="active arrow rd-navbar--has-dropdown rd-navbar-submenu"><a
+                                                href="ueber-uns">Über uns</a>
+                                            <ul class="rd-navbar-dropdown">
+                                                <li><a href="ueber-uns#Unternehmen">Unternehmen</a></li>
+                                                <li><a href="ueber-uns#Ansprechpartner">Ansprechpartner</a></li>
+                                                <li><a
+                                                        href="ueber-uns#Zufriedenheitsgarantie">Zufriedenheitsgarantie</a>
+                                                </li>
+                                                <li><a href="ueber-uns#Mietmodell">Mietmodell</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="/#Kontakt">Kontakt</a></li>
+                                        <li><a href="/#FAQ">Fragen und Antworten</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <section class="section bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30"></div>
+            </div>
+        </section><a class="anchor" id="Unternehmen"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Unternehmen.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Das Unternehmen</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Für optimal betreute Webseiten</h3>
+                            </div>
+                            <p class="first-letter flw">Webdesign Sorgenfrei ist ein junges Unternehmen, bestehend aus
+                                dem Inhaber und Webentwickler Sergej&nbsp;Maisinger,&nbsp;sowie freien Mitarbeitern.</p>
+                            <p>Wir sind Ihr Partner für optimal betreute, moderne Unternehmenswebseiten.</p>
+                            <p>Mit Leidenschaft engagieren wir uns für Ihren sorgenfreien Internetauftritt.</p><p>Dazu gehört unser Rundum-Sorglos-Paket <span data-novi-id="0">mit festem Ansprechpartner</span>, inklusive Haftung, Versicherung und<br>Pflege Ihrer Webseite samt Inhalten.</p><p class="bottom-line">Wir legen besonderen Wert auf langfristige Kundenbindung, die wir mit
+                                höchster Qualität und bestem Service erreichen möchten.<br>Nichts soll Sie daran
+                                hindern, <span data-novi-id="0">auch im Web professionell</span> aufzutreten.</p>
+                            <p>Wir erstellen und pflegen Webseiten nach den neuesten Standards der
+                                Webentwicklung,<br>gehen einen Schritt weiter und übernehmen die größtmögliche
+                                Verantwortung auf rechtlicher Ebene,<br>insbesondere für die sich ständig ändernden
+                                Gesetze der DSGVO.</p>
+                            <p>Unsere Devise: <span data-novi-id="0">Sorglos&nbsp;mieten,&nbsp;statt&nbsp;kaufen.</span>
+                            </p>
+                            <p>So können Sie sich sicher sein, dass Ihre Webseite stets professionell und aktuell
+                                gehalten wird und vermeiden Bußgelder<br>sowie einen unprofessionellen
+                                Internetauftritt.<br>Denn die&nbsp;Zufriedenheit unserer Kunden ist uns wichtiger als
+                                der schnelle Profit.</p>
+                            <p>Wir möchten Ihr Unternehmenspartner auf Lebenszeit werden und Sie sicher bei Ihrem
+                                Auftreten im Internet begleiten.<br>Technisches Wissen ist nicht notwendig, wir
+                                übernehmen die komplette Einrichtung und Pflege Ihrer Webseite,<br>machen Sie sich keine
+                                Sorgen.</p>
+                            <p><span data-novi-id="0">Für Webseiten, die optimal betreut werden. Hier sind Sie nicht auf
+                                    sich allein gestellt!</span></p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Ansprechpartner"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Ansprechpartner.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Ein&nbsp;fester Ansprechpartner</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Für die Digitalisierung Ihres Unternehmens
+                                </h3>
+                            </div>
+                            <div class="tac"><img class="border-radius-10" src="images/Foto.jpg" alt="" width="640" height="480">
+                                <p style="margin-top: -5px; font-size: 10px">Fotografin - Katrin Knaf / Fotowerk
+                                    Büdingen</p>
+                            </div>
+                            <p class="first-letter">Sergej Maisinger, Webentwickler aus Frankfurt am Main und <span
+                                    data-novi-id="0">Inhaber von Webdesign Sorgenfrei:</span></p>
+                            <p><i class="flaticon-quotation" style="font-size: 60px; color: #24a2f1"><br></i><br><span
+                                    data-novi-id="0">Ich sehe meine Aufgabe darin, jedem Unternehmen eine moderne
+                                    Webpräsenz bieten zu können,<br> um dessen Pflege sich bestmöglich gekümmert wird.
+                                    Unkompliziert, zeitsparend und sicher.</span><br><br>Denn in den 20er-Jahren des 21.
+                                Jahrhunderts ist eine Webseite lange nicht mehr nur Werbung oder ein Statussymbol des
+                                Unternehmens, sondern vielmehr schon eine Voraussetzung, um überhaupt wahrgenommen zu
+                                werden.<br>Vor allem für jüngere Generationen wirkt ein Unternehmen ohne Webseite
+                                oft&nbsp;unattraktiv und altmodisch,<br>wenn nicht gar unprofessionell.&nbsp;<br>Ein
+                                Unternehmen ohne Webseite zu führen wird meiner Meinung nach in einigen Jahren, durch
+                                die<br>fortschreitende Digitalisierung, undenkbar.</p>
+                            <p class="">Aus diesem Grund bin ich von der Bedeutung einer Webpräsenz überzeugt
+                                und<br><span data-novi-id="0">Ihr Ansprechpartner für die Digitalisierung Ihres
+                                    Unternehmens.</span></p>
+                            <p>Durch Webdesign Sorgenfrei habe ich meine Berufung gefunden und mir alles Wissen
+                                angeeignet, das mich hierbei weiterbringt.</p>
+                            <p class="bottom-line">Dazu gehören unter anderem Kenntnisse der wichtigsten Sprachen des
+                                Webs:<br></p>
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>PHP</li>
+                                <p>Der Umgang mit der wichtigsten Webserver-Software:</p>
+                                <li>Apache</li>
+                                <p>Sowie das Anwenden der bekanntesten Werkzeuge für umfangreichen Browsersupport:</p>
+                                <li>jQuery</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                            <p class="bottom-line">So kann ich meine Webseiten von Hand programmieren, ohne von einem
+                                Content Management System,<br>wie z.&nbsp;B. WordPress, abhängig zu sein.</p>
+                            <p>Einen Spruch, mit dem Verwandte und Freunde mich gerne beschreiben ist: Wenn er etwas
+                                macht, dann macht er es richtig. Genau diesen Satz habe ich auch bei der Gründung von
+                                Webdesign Sorgenfrei hören dürfen und er hat mir noch&nbsp;mal deutlich gemacht, dass
+                                sich jede Investition an Zeit und Geld lohnen wird.</p>
+                            <p>Mit vielen geschlossenen Verträgen, belegten Kursen, Gedanken und Unternehmergeist ist
+                                eine Dienstleistung entstanden, die ich guten Gewissens anbieten kann, da sie einen
+                                echten Mehrwert für meine Kunden schafft und sich von den üblichen Webagentur-Angeboten
+                                in vielerlei Hinsicht unterscheidet.<br></p>
+                            <p data-novi-id="0">Gerne gestalte ich auch Ihre Webseite - bestens betreut, von Anfang an!
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Zufriedenheitsgarantie"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Zufriedenheitsgarantie.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Zufriedenheitsgarantie</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Mit Kundenzufriedenheit als höchste
+                                    Priorität</h3>
+                            </div>
+                            <p class="first-letter">Produkt verkauft - <span data-novi-id="0">aus den Augen, aus dem
+                                    Sinn?</span></p>
+                            <p>Dieses reale Problem greift Webdesign Sorgenfrei auf und hebt sich damit von der Masse
+                                ab. Wir&nbsp;möchten unseren Gewinn ehrlich erwirtschaften und machen diesen bewusst
+                                abhängig von der Kundenzufriedenheit.</p>
+                            <p>Das bedeutet: Unser Modell rentiert sich nur, wenn Sie langjähriger Kunde bei uns
+                                bleiben.<br>Sie können sich also sicher sein, dass Kundenzufriedenheit unsere höchste
+                                Priorität ist.</p>
+                            <p class="bottom-line"><span data-novi-id="0">Unsere Zufriedenheitsgarantie besteht aus
+                                    folgenden 5 Leitsätzen:</span></p>
+                            <ol>
+                                <li>Wir sind transparent, ehrlich und kundenorientiert.</li>
+                                <li>Wer nicht zufrieden ist, muss nicht zahlen, ohne Wenn und Aber.</li>
+                                <li>Keinerlei versteckte Kosten, ein monatlicher Betrag.</li>
+                                <li>Wir kümmern uns um alles, was direkt mit Ihrer Webseite zusammenhängt.</li>
+                                <li>Wir setzen auf langfristige Kundenbindung und sind immer für Sie da, auch in
+                                    Zukunft.</li>
+                            </ol>
+                            <p data-novi-id="0">Denn bei uns haben Sorgen keinen Platz!</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Mietmodell"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Mietmodell.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Das&nbsp;Mietmodell</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title tac">Sorgenfrei, dank Rundum-sorglos-Service</h3>
+                            </div>
+                            <p class="first-letter">Zu einem Auftreten im Web gehört mehr als nur eine Webseite zu
+                                kaufen - wir lassen Sie nicht allein.<br>Von Beratung und Erstellung bis zu Pflege und
+                                Wartung.</p>
+                            <p>Sorgenfrei, dank kundenorientiertem Service und ausschließlich bewährter
+                                Qualitätsdienste.</p>
+                            <p class="bottom-line"><span data-novi-id="0">Drei gute Gründe, sich eine Webseite zu
+                                    mieten:</span></p>
+                            <ol>
+                                <li>Webseiten altern mit der Zeit, da die Technik voranschreitet und Sicherheitsrisiken
+                                    zunehmen. Nur Beispiele sind hier die Kompatibilität von immer mehr Bildschirmgrößen
+                                    und Geräten oder der Missbrauch von Webseiten-Servern für Spam-Mails.<br></li><br><li>Ebenso ändern sich stetig Gesetze, an die sich jeder mit einem öffentlichen Internetauftritt zu halten hat, Stichwort: DSGVO. Seit 2018 sind mehr als die Hälfte der deutschen
+                                    Webseiten abmahngefährdet und es ist den Betreibern meist nicht bewusst.<br></li>
+                                <br>
+                                <li>Bei späteren Änderungswünschen gibt es oft lange Wartezeiten und hohe
+                                    Folgerechnungen.<br>Beispielsweise vergrößert sich Ihr Team oder Leistungen kommen
+                                    hinzu.</li>
+                            </ol>
+                            <p>Genau diese Probleme greift Webdesign Sorgenfrei auf und bietet einen
+                                Rundum-sorglos-Service für den eigenen Internetauftritt, inklusive Haftung und
+                                rechtlicher Absicherung - durch unkompliziertes Mieten Ihrer Webseite.</p>
+                            <p>Unsere Tarife bieten außerdem noch zahlreiche weitere Vorteile, lesen Sie sich gerne die
+                                Beschreibungen der einzelnen Leistungen durch oder fragen Sie uns.</p>
+                            <p><span data-novi-id="0">Wir würden uns freuen, Sie bald als neuen Kunden begrüßen zu
+                                    dürfen!</span></p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="section footer-modern context-dark">
+            <div class="footer-modern__main bg-gray-3 novi-bg novi-bg-img"
+                style="background-image: linear-gradient(360deg, rgb(50, 60, 71) 3%, rgb(79, 95, 112) 100%);">
+                <div class="container">
+                    <div
+                        class="row row-50 justify-content-sm-center justify-content-md-start justify-content-lg-between">
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Pflichtbewusst</p><div><img class="fr1"
+                                src="images/Zufriedenheitsgarantie_Logo.png" loading="lazy" alt=""></div><div><img class="fr2"
+                                src="images/SSL.png" loading="lazy" alt=""></div>
+                        </div>
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Nachhaltig</p><div><img class="fr1eco"
+                                src="images/klimaneutrales_hosting.png" loading="lazy" alt=""></div><div><img class="fr2"
+                                src="images/serverstandort.png" loading="lazy" alt=""></div>
+                        </div>
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Rechtskonform</p><div><img class="fr1"
+                                src="images/DSGVO_konform_Logo.png" loading="lazy" alt=""></div><div><img class="fr2"
+                                src="images/erecht24.png" loading="lazy" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-default__aside bg-gray-5 novi-bg novi-bg-img">
+                <div class="container">
+                    <div class="footer-default__aside-inner">
+                        <p class="rights"><span>©&nbsp; </span><span
+                                class="copyright-year">2021</span><span>&nbsp;Webdesign Sorgenfrei &nbsp;|
+                                &nbsp;Ihre&nbsp;Webseite&nbsp;-&nbsp;Unsere&nbsp;Verantwortung</span></p>
+                        <ul class="list-separated list-inline"><a href="pdf/Fragebogen"
+                                style="      text-decoration: underline">Fragebogen</a>&nbsp; |&nbsp; <a href="pdf/AGB"
+                                style="      text-decoration: underline">AGB</a>&nbsp; |&nbsp; <a
+                                href="datenschutzerklaerung"
+                                style="      text-decoration: underline">Datenschutzerklärung</a>&nbsp;&nbsp;|&nbsp;<a
+                                href="impressum" style="      text-decoration: underline">Impressum</a>
+                            <li></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="termin-buchen-button"><a href="/#etifr" class="termin-buchen">Termin buchen</a></div>
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

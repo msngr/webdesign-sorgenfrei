@@ -1,0 +1,145 @@
+$flaticon-font: "flaticon";
+
+@font-face {
+    font-family: $flaticon-font;
+    src: url("./flaticon.ttf?8560441403844e00d56f6643a6c4ec1a") format("truetype"),
+url("./flaticon.woff?8560441403844e00d56f6643a6c4ec1a") format("woff"),
+url("./flaticon.woff2?8560441403844e00d56f6643a6c4ec1a") format("woff2"),
+url("./flaticon.eot?8560441403844e00d56f6643a6c4ec1a#iefix") format("embedded-opentype"),
+url("./flaticon.svg?8560441403844e00d56f6643a6c4ec1a#flaticon") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$flaticon-map: (
+    "search-interface-symbol": "\f101",
+    "up-arrow": "\f102",
+    "plus": "\f103",
+    "minus": "\f104",
+    "email": "\f105",
+    "check": "\f106",
+    "price-tag": "\f107",
+    "quotation": "\f108",
+    "rent": "\f109",
+    "review": "\f10a",
+    "callcenter": "\f10b",
+    "work-from-home": "\f10c",
+    "faq": "\f10d",
+    "news": "\f10e",
+    "news-1": "\f10f",
+    "watch": "\f110",
+    "eye": "\f111",
+    "wifi": "\f112",
+    "website": "\f113",
+    "email-1": "\f114",
+    "image": "\f115",
+    "browser": "\f116",
+    "analytics": "\f117",
+    "justice-scale": "\f118",
+    "protection": "\f119",
+    "web-development": "\f11a",
+    "maintenance": "\f11b",
+    "cloud-hosting": "\f11c",
+    "grafikdesign": "\f11d",
+    "instrumententafel": "\f11e",
+);
+
+.flaticon-search-interface-symbol:before {
+    content: map-get($flaticon-map, "search-interface-symbol");
+}
+.flaticon-up-arrow:before {
+    content: map-get($flaticon-map, "up-arrow");
+}
+.flaticon-plus:before {
+    content: map-get($flaticon-map, "plus");
+}
+.flaticon-minus:before {
+    content: map-get($flaticon-map, "minus");
+}
+.flaticon-email:before {
+    content: map-get($flaticon-map, "email");
+}
+.flaticon-check:before {
+    content: map-get($flaticon-map, "check");
+}
+.flaticon-price-tag:before {
+    content: map-get($flaticon-map, "price-tag");
+}
+.flaticon-quotation:before {
+    content: map-get($flaticon-map, "quotation");
+}
+.flaticon-rent:before {
+    content: map-get($flaticon-map, "rent");
+}
+.flaticon-review:before {
+    content: map-get($flaticon-map, "review");
+}
+.flaticon-callcenter:before {
+    content: map-get($flaticon-map, "callcenter");
+}
+.flaticon-work-from-home:before {
+    content: map-get($flaticon-map, "work-from-home");
+}
+.flaticon-faq:before {
+    content: map-get($flaticon-map, "faq");
+}
+.flaticon-news:before {
+    content: map-get($flaticon-map, "news");
+}
+.flaticon-news-1:before {
+    content: map-get($flaticon-map, "news-1");
+}
+.flaticon-watch:before {
+    content: map-get($flaticon-map, "watch");
+}
+.flaticon-eye:before {
+    content: map-get($flaticon-map, "eye");
+}
+.flaticon-wifi:before {
+    content: map-get($flaticon-map, "wifi");
+}
+.flaticon-website:before {
+    content: map-get($flaticon-map, "website");
+}
+.flaticon-email-1:before {
+    content: map-get($flaticon-map, "email-1");
+}
+.flaticon-image:before {
+    content: map-get($flaticon-map, "image");
+}
+.flaticon-browser:before {
+    content: map-get($flaticon-map, "browser");
+}
+.flaticon-analytics:before {
+    content: map-get($flaticon-map, "analytics");
+}
+.flaticon-justice-scale:before {
+    content: map-get($flaticon-map, "justice-scale");
+}
+.flaticon-protection:before {
+    content: map-get($flaticon-map, "protection");
+}
+.flaticon-web-development:before {
+    content: map-get($flaticon-map, "web-development");
+}
+.flaticon-maintenance:before {
+    content: map-get($flaticon-map, "maintenance");
+}
+.flaticon-cloud-hosting:before {
+    content: map-get($flaticon-map, "cloud-hosting");
+}
+.flaticon-grafikdesign:before {
+    content: map-get($flaticon-map, "grafikdesign");
+}
+.flaticon-instrumententafel:before {
+    content: map-get($flaticon-map, "instrumententafel");
+}

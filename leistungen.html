@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="de">
+
+<head>
+    <title>Tarife und Leistungen</title>
+    <meta name="author" content="Webdesign Sorgenfrei B&uuml;dingen Sergej Maisinger">
+    <meta name="description"
+        content="Unsere Tarife und Leistungen auf einen Blick. Von Wedesign und Webpflege, bis zu Webhosting und Webwartung.">
+    <meta name="keywords"
+        content="Webdesign, Webseite, Webentwicklung, Webseite erstellen lassen, Webseite mieten, Hosting, E-Mail-Einrichtung, Plugins, Wartung, Pflege, SEO, Unternehmenslogo">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/novi.css">
+    <style type="text/css">
+        #page-loader {
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 20px 8%;
+            z-index: 9999999;
+            opacity: 0.8;
+            background: #fff;
+            transition: .3s all ease
+        }
+
+        #page-loader .page-loader-body {
+            text-align: center
+        }
+
+        #page-loader *+.cssload-wrapper {
+            margin-top: 30px
+        }
+
+        #page-loader.loaded {
+            display: none;
+            z-index: -10000
+        }
+
+        [data-x-mode=true] #page-loader {
+            display: none !important
+        }
+
+        .cssload-wrapper {
+            width: 300px;
+            max-width: 95%
+        }
+
+        .cssload-border {
+            position: relative;
+            width: 100%;
+            padding: 8px
+        }
+
+        .cssload-whitespace {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 5px;
+            margin: 0 auto
+        }
+
+        .cssload-line {
+            position: absolute;
+            width: 100%;
+            height: inherit;
+            background: linear-gradient(90deg, #04ccfc, #5fc4f8);
+            animation: cssload-slide 2s ease-in-out infinite both
+        }
+
+        @media (min-width: 768px) {
+            .cssload-wrapper {
+                width: 400px
+            }
+        }
+
+        @keyframes cssload-slide {
+            0% {
+                left: -100%
+            }
+
+            100% {
+                left: 100%
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="page-loader">
+        <div class="page-loader-body"><img src="images/Logo.png" alt="">
+            <div class="cssload-wrapper">
+                <div class="cssload-border">
+                    <div class="cssload-whitespace">
+                        <div class="cssload-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page">
+        <header class="section page-header">
+            <div class="rd-navbar-wrap">
+                <nav class="rd-navbar rd-navbar-classic novi-bg" data-layout="rd-navbar-fixed"
+                    data-sm-layout="rd-navbar-fixed" data-sm-device-layout="rd-navbar-fixed"
+                    data-md-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed"
+                    data-lg-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-static"
+                    data-xl-device-layout="rd-navbar-static" data-xl-layout="rd-navbar-static"
+                    data-stick-up-clone="false" data-md-stick-up-offset="50%" data-lg-stick-up-offset="50%"
+                    data-md-stick-up="true" data-lg-stick-up="true">
+                    <div class="rd-navbar-outer">
+                        <div class="rd-navbar-inner">
+                            <div class="rd-navbar-panel"><button class="rd-navbar-toggle"
+                                    data-rd-navbar-toggle=".rd-navbar-nav-wrap" aria-label="Menü"><span></span></button>
+                                <div class="rd-navbar-brand"><a class="brand" href="/" aria-label="Menü">
+                                        <div class="brand__name"><img class="brand__logo-dark" src="images/Logo.png"
+                                                alt="" width="85" height="56"></div>
+                                    </a></div>
+                            </div>
+                            <div class="rd-navbar-body">
+                                <div class="rd-navbar-aside">
+                                    <div class="rd-navbar-content-outer">
+                                        <div class="rd-navbar-content__toggle rd-navbar-static--hidden"
+                                            data-rd-navbar-toggle=".rd-navbar-content"><span></span></div>
+                                        <div class="rd-navbar-content">
+                                            <ul class="list-bordered list-inline">
+                                                <li>
+                                                    <dl class="list-terms-inline">Webdesign Sorgenfrei </dl>
+                                                </li>
+                                                <li>
+                                                    <dl class="list-terms-inline">Ihre Webseite - Unsere Verantwortung
+                                                    </dl>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="rd-navbar-nav-wrap">
+                                    <div class="rd-navbar-element">
+                                        <div class="rd-navbar-search rd-navbar-search-toggled"><button
+                                                class="rd-navbar-search-toggle"
+                                                data-rd-navbar-toggle=".rd-navbar-search"></button>
+                                            <form class="rd-search" action="suchergebnisse"
+                                                data-search-live="rd-search-results-live" method="GET">
+                                                <div class="form-wrap"><input class="form-input"
+                                                        id="rd-navbar-search-form-input" type="text" name="s"
+                                                        autocomplete="off"><label class="form-label"
+                                                        for="rd-navbar-search-form-input">Suchbegriff
+                                                        eingeben...</label></div><button class="rd-navbar-search-submit"
+                                                    type="submit"></button>
+                                                <div class="rd-search-results-live" id="rd-search-results-live"></div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                    <ul class="rd-navbar-nav raleway500">
+                                        <li><a href="/">Übersicht</a></li>
+                                        <li class="active arrow rd-navbar--has-megamenu rd-navbar-submenu"><a
+                                                href="leistungen">Leistungen</a>
+                                            <ul
+                                                class="rd-navbar-megamenu rd-navbar-open-right rd-navbar-open-right rd-navbar-open-right rd-navbar-open-right">
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#UnsereTarife"><i
+                                                                class="flaticon-price-tag icon-nav"></i>Unsere
+                                                            Tarife</a></li>
+                                                    <li class="tarife dn">Basic</li>
+                                                    <li class="dn">Business</li>
+                                                    <li class="dn">Business Individual</li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#Webdesign"><i
+                                                                class="flaticon-grafikdesign icon-nav"></i>Webdesign</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webhosting"><i
+                                                                class="flaticon-cloud-hosting icon-nav"></i>Webhosting</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webwartung"><i
+                                                                class="flaticon-maintenance icon-nav"></i>Webwartung</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Webpflege"><i
+                                                                class="flaticon-web-development icon-nav"></i>Webpflege</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#Monitoring"><i
+                                                                class="flaticon-instrumententafel icon-nav"></i>Monitoring</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Sicherheit"><i
+                                                                class="flaticon-protection icon-nav"></i>Sicherheit</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Rechtliches"><i
+                                                                class="flaticon-justice-scale icon-nav"></i>Rechtliches</a>
+                                                    </li>
+                                                    <li><a href="leistungen#SEO-Google"><i
+                                                                class="flaticon-browser icon-nav"></i>SEO/Google</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="rd-megamenu-list">
+                                                    <li><a href="leistungen#E-Mail"><i
+                                                                class="flaticon-email-1 icon-nav"></i>E-Mail</a></li>
+                                                    <li><a href="leistungen#Plugins"><i
+                                                                class="flaticon-website icon-nav"></i>Plugins</a></li>
+                                                    <li><a href="leistungen#Statistik"><i
+                                                                class="flaticon-analytics icon-nav"></i>Statistik</a>
+                                                    </li>
+                                                    <li><a href="leistungen#Unternehmenslogo"><i
+                                                                class="flaticon-image icon-nav"></i>Unternehmenslogo</a>
+                                                    </li>
+                                                </ul>
+                                            </ul>
+                                        </li>
+                                        <li><a href="terminplaner">Terminfunktion</a></li>
+                                        <li class="rd-navbar--has-dropdown rd-navbar-submenu"><a href="ueber-uns">Über
+                                                uns</a>
+                                            <ul class="rd-navbar-dropdown">
+                                                <li><a href="ueber-uns#Unternehmen">Unternehmen</a></li>
+                                                <li><a href="ueber-uns#Ansprechpartner">Ansprechpartner</a></li>
+                                                <li><a
+                                                        href="ueber-uns#Zufriedenheitsgarantie">Zufriedenheitsgarantie</a>
+                                                </li>
+                                                <li><a href="ueber-uns#Mietmodell">Mietmodell</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="/#Kontakt">Kontakt</a></li>
+                                        <li><a href="/#FAQ">Fragen und Antworten</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Tarife.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Unsere&nbsp;Tarife und Leistungen</h2>
+                </div>
+            </div>
+        </section><a class="anchor" id="UnsereTarife"></a>
+        <section class="section section-sm bg-gray-lighter novi-bg novi-bg-img"
+            style="background-color: rgb(244, 246, 252); background-image: none;">
+            <div class="container">
+                <h3>Sorgenfrei-Tarife</h3>
+                <div class="row row-fix">
+                    <div class="col-12">
+                        <div class="pricing-table pricing-table-classic">
+                            <article class="pricing-table__item pricing-table-classic__item novi-bg">
+                                <div class="pricing-table__item-header">
+                                    <p class="pricing-table__item-title">Basis</p>
+                                </div>
+                                <div class="pricing-table__item-price"><span
+                                        class="pricing-table__item-price-value">39</span>
+                                    <div class="pricing-table__item-price-aside"><span class="top">€/Monat*</span><span
+                                            class="bottom">zzgl. MwSt</span></div>
+                                </div>
+                                <ul class="pricing-table__item-features">
+                                    <li class="">- <span data-novi-id="1">Werden Sie digital</span>
+                                        -<br><br>OnePage-Webseite</li>
+                                    <li>E-Mail-Adresse</li>
+                                    <li class=""><a href ="ueber-uns#Mietmodell">Rundum-sorglos-Paket</a>**<br><span data-novi-id="2">(in allen Tarifen
+                                            enthalten)</span></li>
+                                    <li></li>
+                                </ul>
+                                <div class="pricing-table__item-control"><a class="button button-default button-ujarak"
+                                        href="/#etifr">Anfragen</a></div>
+                            </article>
+                            <article
+                                class="pricing-table__item pricing-table-classic__item novi-bg pricing-table-classic__item_prefered">
+                                <div class="pricing-table__item-header">
+                                    <p class="pricing-table__item-title_preferred">Business</p>
+                                </div>
+                                <div class="pricing-table__item-price"><span
+                                        class="pricing-table__item-price-value">69</span>
+                                    <div class="pricing-table__item-price-aside"><span class="top">€/Monat*</span><span
+                                            class="bottom">zzgl. MwSt</span></div>
+                                </div>
+                                <ul class="pricing-table__item-features">
+                                    <li class="">- <span data-novi-id="1">Präsentieren Sie sich</span> -<br><br><a
+                                            href="leistungen#Webdesign">Bis zu&nbsp;5 Inhaltsseiten</a></li>
+                                    <li><a href="leistungen#E-Mail">E-Mail-Postfach</a></li>
+                                    <li><a href="leistungen#Plugins">Standard Plugins</a></li>
+                                    <li><a href="leistungen#Unternehmenslogo">Stock&nbsp;Logo</a></li>
+                                </ul>
+                                <div class="pricing-table__item-control"><a class="button button-primary button-ujarak"
+                                        href="/#etifr">Anfragen</a></div>
+                            </article>
+                            <article class="pricing-table__item pricing-table-classic__item novi-bg">
+                                <div class="pricing-table__item-header">
+                                    <p class="pricing-table__item-title">Business Individual</p>
+                                </div>
+                                <div class="pricing-table__item-price"><span
+                                        class="pricing-table__item-price-value">99</span>
+                                    <div class="pricing-table__item-price-aside"><span class="top">€/Monat*</span><span
+                                            class="bottom">zzgl. MwSt</span></div>
+                                </div>
+                                <ul class="pricing-table__item-features">
+                                    <li class="hide-select">- <span data-novi-id="1">Heben Sie sich ab</span>
+                                        -<br><br>Bis zu 15 Inhaltsseiten</li>
+                                    <li>Mehrere Postfächer</li>
+                                    <li>Spezielle Plugins</li>
+                                    <li>Individuelles Unternehmenslogo</li>
+                                </ul>
+                                <div class="pricing-table__item-control"><a class="button button-default button-ujarak"
+                                        href="/#etifr">Anfragen</a></div>
+                            </article>
+                            <div style="padding-top: 10px; margin: 0 auto; padding-bottom: 10px">
+                                <p class="">* Abzüglich 5% Nachlass im Jahresabo.
+                                    &nbsp;|&nbsp;&nbsp;Mindestvertragslaufzeit: 24 Monate.
+                                    &nbsp;|&nbsp;&nbsp;Kündigungsfrist: 1 Monat zum Monatsende.<br>Bei Vertragsabschluss wird eine Anzahlung in Höhe von 3 Monatsbeiträgen fällig.<br>**&nbsp;Das
+                                    Rundum-sorglos-Paket beinhaltet, bis auf die Plugins, alle unsere Leistungen.
+                                    Aufgezählt sind nur die Unterschiede zwischen den Tarifen.<br><span
+                                        data-novi-id="0">Verbraucherhinweis:&nbsp;Unser Angebot richtet sich
+                                        ausschließlich an Unternehmer.</span> Es gelten unsere <a href="pdf/AGB">AGB.</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section breadcrumbs-custom"><a class="anchor" id="Webdesign"></a>
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Webdesign.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Webdesign</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-grafikdesign"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Modern und benutzerfreundlich</h3>
+                            </div>
+                            <p class="first-letter">Ein gutes Webdesign besteht nicht nur aus dem optischen Design einer
+                                Webseite.<br>Noch wichtiger sind <span data-novi-id="0">Funktion und
+                                    Benutzerfreundlichkeit.</span> Die Webseite muss kompatibel mit allen gängigen
+                                Browsern sein und den Besuchern eine einfache Möglichkeit bieten, an Informationen zu
+                                kommen.</p>
+                            <p>Vor einigen Jahren ist beispielsweise der Aspekt der "responsiveness"
+                                hinzugekommen.<br>Hierbei muss die Webseite auch geräteübergreifend auf verschiedensten
+                                Bildschirmgrößen gut dargestellt werden.<br>Mittlerweile finden die meisten Aufrufe von
+                                Webseiten auf dem Smartphone statt und der Trend geht weiterhin in diese
+                                Richtung.<br><span data-novi-id="0">Deshalb ist unser Ansatz: Mobile first!</span></p>
+                            <p>Wir erstellen Ihre Webseite nach den aktuellsten Standards des Webdesigns und beziehen
+                                Ihre Designwünsche mit ein, bis Sie zufrieden sind. Sollten Sie uns keine besonderen
+                                Vorgaben geben, erhalten Sie eine schlichte, moderne und praktische Seite, da dies unser
+                                bevorzugter Stil ist.</p>
+                            <p class="bottom-line">Jeder unserer Tarife enthält zudem <span
+                                    data-novi-id="0">professionelle Stock-Bilder von Fotografen</span> und Designern aus
+                                Adobe&nbsp;Stock.<br>Hochwertige Bilder werten eine Webseite sichtlich auf und
+                                vermitteln Professionalität.</p>
+                            <p>Im <span data-novi-id="0">Basis-Tarif</span> vermitteln wir die wichtigsten Informationen
+                                Ihres Unternehmens auf einer längeren Startseite mit jeweils verschiedenen kurzen
+                                Abschnitten. Impressum und Datenschutzerklärung zählen nicht als Inhalt und&nbsp;sind in
+                                allen Tarifen inklusive.</p>
+                            <p>Der <span data-novi-id="0">Business-Tarif</span> erlaubt bis zu 5 Seiten - zusätzlich zu
+                                Impressum und Datenschutzerklärung.<br>Diese können sein: Startseite, Leistungen, Über
+                                uns/Praxis/Unternehmen, Kontakt, FAQ, Aktuelles, Tipps/Ratschläge/Expertenwissen,
+                                Partner, Kunden, Team, Geräte, etc.</p>
+                            <p>Mit dem <span data-novi-id="0">Business Individual-Tarif</span> erstellen wir Ihnen bis
+                                zu 15 Seiten und Sie können unter anderem umfassender über Ihre Leistungen, Angebote
+                                oder Ihr Team informieren.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section breadcrumbs-custom"><a class="anchor" id="Webhosting"></a>
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Webhosting.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Webhosting</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-cloud-hosting"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Mehrfach ausgezeichnet</h3>
+                            </div>
+                            <p class="first-letter">Damit eine Webseite im World Wide Web gefunden werden kann, muss sie
+                                auf einem Server liegen, der wiederum mit dem Internet verbunden ist. Diesen Vorgang
+                                nennt man vereinfacht ausgedrückt Webhosting, kurz: Hosting.</p>
+                            <p>Dabei gibt es einiges zu beachten und das sollte man wirklich nur darauf spezialisierten
+                                Unternehmen überlassen.</p>
+                            <p class="bottom-line">Wir haben bewusst keinen eigenen Webserver, stattdessen haben wir uns
+                                <span data-novi-id="0">den unserer Meinung nach besten Anbieter ausgesucht -
+                                    WebGo:</span></p>
+                            <ul>
+                                <li>Mehrfach ausgezeichneter Hosting-Anbieter in Deutschland mit Zufriedenheitsgarantie
+                                </li>
+                                <li>Platz 1 in mehreren Tests bezüglich Geschwindigkeit und Erreichbarkeit</li>
+                                <li>Serverstandort Deutschland, am größten Internet-Knotenpunkt Europas in Frankfurt am
+                                    Main</li>
+                                <li>CO2-neutrales Hosting für die Umwelt</li>
+                                <li>Neuester Stand der Technik - Schnelle SSD-Speichermedien</li>
+                            </ul>
+                            <p><span data-novi-id="0">Das Webhosting wird in jedem Tarif von uns übernommen.</span>
+                                Domainregistrierung (Web-Adresse) und Hosting laufen auf unseren Namen, Sie brauchen
+                                sich um nichts kümmern.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Webwartung"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Webwartung.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Webwartung</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-maintenance"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Technisch immer aktuell</h3>
+                            </div>
+                            <p class="first-letter flw">Wie ein Haus mit den Jahren altert, so altert auch eine Webseite - nur um einiges schneller.<br>Die Technik schreitet in immer höherer Geschwindigkeit voran und erfordert
+                                Anpassungen.<br>Neue Gesetze werden beschlossen, das Design verliert an
+                                Aktualität.<br>Neue Sicherheitslücken entstehen, das Nutzerverhalten ändert sich.</p>
+                            <p class="bottom-line"><span data-novi-id="0">Einmal gekauft bedeutet also nicht, dass man
+                                    auch zukünftig eine funktionierende Webseite hat.</span><br>Das weiß auch das
+                                Finanzamt und gibt Webseiten eine Nutzungsdauer von lediglich 3 Jahren.<br>Dass Sie
+                                somit alle 3 Jahre eine neue Webseite von der Steuer absetzen können, hat nämlich seine
+                                Gründe.</p>
+                            <p>Lassen Sie Ihre Webseite nicht verwahrlosen und setzen Sie sich und Ihre Kunden keinen
+                                Sicherheitsrisiken aus.<br><span data-novi-id="0">Unsere Webwartung ist in allen Tarifen
+                                    inklusive.</span></p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Webpflege"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Webpflege.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Webpflege</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-web-development"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Anpassungen und Änderungen</h3>
+                            </div>
+                            <p class="first-letter">Eine Webseite bleibt in den seltensten Fällen für immer so, wie sie
+                                erstellt wurde.<br>Es ändern sich Namen, Adressen, Unternehmensfarben, Bilder, das Team,
+                                Öffnungszeiten und vieles mehr.<br>Auch möchte man seinen Kunden über die Webseite oft
+                                etwas mitteilen, Wissen weitergeben oder Dokumente bereitstellen. Beispiele hierfür sind
+                                Urlaubszeiten, Neuigkeiten, Tipps und Formulare.</p>
+                            <p class="bottom-line"><span data-novi-id="0">Soll sich etwas an Ihrer Webseite ändern, sind
+                                    wir für Sie da.</span><br>Eine formlose E-Mail reicht und die Änderung ist
+                                spätestens am nächsten Werktag online.<br>Dringende Änderungen werden von uns, soweit
+                                Möglich, sofort nach Kenntnisnahme umgesetzt.</p>
+                            <p><span data-novi-id="0">Die Webpflege ist fester Bestandteil jedes Tarifs.</span><br>Kein
+                                Selbermachen, kein Preiserfragen, keine zusätzlichen Rechnungen.<br>Einfach und
+                                jederzeit.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Monitoring"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Monitoring.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Monitoring</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-instrumententafel"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Überwachung auf Funktion</h3>
+                            </div>
+                            <p class="first-letter">Es kann viele unterschiedliche Gründe geben, warum sich Webseiten
+                                nicht wie gewünscht verhalten.</p>
+                            <p>Deshalb werden unsere <span data-novi-id="0">Webseiten regelmäßig aufgerufen und
+                                    überwacht.</span></p>
+                            <p>Funktionieren sie, wie sie sollen? Laden sie zügig? Stören Bots den Betrieb? Ist der
+                                Server offline?</p>
+                            <p class="bottom-line">Denn niemand möchte von seinen Kunden auf Probleme bei Benutzung der
+                                Webseite hingewiesen werden.</p>
+                            <p class=""><span data-novi-id="0">Das Monitoring ist in allen Tarifen inklusive.</span></p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Sicherheit"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Sicherheit.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Sicherheit</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-protection"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title tac">Verschlüsselung, Updates, Backups</h3>
+                            </div>
+                            <p class="first-letter">Stellen Sie sich vor, ein Kunde wird auf Ihrer Webseite
+                                aufgefordert, sensible Daten einzugeben.<br>Allerdings nicht von Ihnen, sondern von
+                                Hackern. Ihm entsteht ein Schaden.</p>
+                            <p><span data-novi-id="0">Er verklagt Sie.</span></p>
+                            <p>Dies kann Ihnen bei Webdesign Sorgenfrei nicht passieren, da Ihre Webseite vollständig in
+                                unseren Verantwortungsbereich fällt.</p>
+                            <p>Natürlich nutzen wir immer die aktuellsten Sicherheitsstandards.<br>SSL-Verschlüsselung
+                                und viele weitere Sicherheitseinstellungen werden von uns vorgenommen.<br>Doch sollte
+                                uns auch&nbsp;mal ein Fehler unterlaufen, sind wir <span
+                                    data-novi-id="0">berufshaftpflichtversichert über die Markel Insurance
+                                    SE,</span><br>unter anderem Experten für IT- und
+                                Mediaberufshaftpflichtversicherungen.</p>
+                            <p class="bottom-line">Zusätzlich führen wir auch alle nötigen Sicherheitsupdates und
+                                regelmäßige Backups durch.</p>
+                            <p class=""><span data-novi-id="0">Vollständig abgesichert in jedem Tarif.</span></p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Rechtliches"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Rechtliches.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Rechtliches</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-justice-scale"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">DSGVO-Konformität und Haftung</h3>
+                            </div>
+                            <p class="first-letter">Eine Webseite ist in der Regel für die Öffentlichkeit bestimmt und
+                                für jeden zugänglich.<br>Verständlich, dass es dann bestimmte Gesetze gibt, die
+                                eingehalten werden müssen.</p>
+                            <p>Dazu gehören <span data-novi-id="0">Auskunfts-, wie auch Datenschutzpflichten und die
+                                    Wahrung des Urheberrechts.</span></p>
+                            <p>Je nach verwendeten Plugins, werden mehr oder weniger personenbezogene Daten erhoben,
+                                mindestens aber die IP-Adresse. Dies dient der Aufklärung von möglichem Missbrauch und
+                                ist auch legitim, trotzdem muss in einer Datenschutzerklärung darauf hingewiesen werden.
+                            </p>
+                            <p><span data-novi-id="0">Jeder noch so kleine Fehler kann einen Abmahngrund
+                                    darstellen.</span><br>Ob ein lückenhaftes Impressum, fehlende Bildnachweise oder
+                                Cookies, die ohne Zustimmung gesetzt werden.<br>Durch die Einführung der
+                                Datenschutzgrundverordnung, kurz DSGVO, wurden die Gesetze konkretisiert und verschärft,
+                                was Abmahnanwälte auf den Plan gerufen hat.<br>Das Interessante ist, wie wenig dem
+                                Beachtung geschenkt wird. Wir vermuten, es gibt einfach nicht genug Abmahnanwälte für
+                                die Menge an fehlerhaften Webseiten, die uns tagtäglich begegnen.</p>
+                            <p>Nicht ohne Grund stellen Agenturen oft keine Datenschutzerklärung oder nur ein Muster
+                                bereit.<br>Um sich richtig auszukennen, muss man zusätzliche Kurse absolvieren und ein
+                                Restrisiko in Kauf nehmen.<br><span data-novi-id="0">Oft wird der Gang zum Anwalt
+                                    empfohlen.</span><br>Sparen Sie sich diese Kosten und lassen Sie es nicht darauf
+                                ankommen.</p>
+                            <p class="bottom-line">Wir sind <span data-novi-id="0">Partner von eRecht24,</span> einem
+                                renommierten Online-Service zur rechtlichen Absicherung von Webseiten.<br>Dadurch bieten wir Ihnen anwaltsgeprüfte Klauseln für das (E-Mail-)Impressum und die Datenschutzerklärung, die vor allem auch bei Gesetzesänderungen aktualisiert werden.</p>
+                            <p class="">Durch unser Mietmodell übernehmen wir auch die <span data-novi-id="0">volle
+                                    Verantwortung für alle Inhalte Ihrer Webseite in jedem Tarif.</span></p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="SEO-Google"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/SEO_Google.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">SEO/Google</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-browser"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Indexierung in Suchmaschinen</h3>
+                            </div>
+                            <p class="first-letter">Search Engine Optimization, zu Deutsch „Suchmaschinenoptimierung“,
+                                dient der Sichtbarkeit Ihrer Webseite in Suchmaschinen wie Google und Bing. Da sich
+                                Suchmaschinen nicht einfach austricksen lassen und jeder auf dem ersten Platz sein
+                                möchte, ist mit dem SEO-Manager schon ein neuer Beruf dafür entstanden.<br>Große
+                                Unternehmen zahlen jeden Monat&nbsp;4-stellige Beträge, um ein gutes Ergebnis zu
+                                erzielen.</p>
+                            <p>Wir machen Ihnen nichts vor, Ihre Webseite auf Platz 1 in den Suchergebnissen zu
+                                katapultieren.<br>Das ist in dem Preissegment nicht möglich, aber auch nicht notwendig.
+                            </p>
+                            <p>Meistens reicht <span data-novi-id="0">ein gutes Ergebnis im lokalen Umfeld</span>, was
+                                durchaus machbar ist.<br>Wenn man sich mit den Basics auskennt und diese konsequent
+                                anwendet, führt dies oft schon zu guten Ergebnissen.<br>Ganz nach dem Pareto-Prinzip
+                                lässt sich ungefähr mit 20&nbsp;% des Aufwands schon 80&nbsp;% des Ergebnisses
+                                erreichen.</p>
+                            <p>Auch die <span data-novi-id="0">technische Umsetzung spielt eine Rolle und wird von uns
+                                    beachtet.</span></p>
+                            <p>Mit dem Alter und steigenden Besucherzahlen steigt die Webseite auch weiter in den
+                                Suchergebnissen auf.<br>Allerdings kommt es hierbei auch immer auf Ihre Konkurrenz an,
+                                die sich unserem Einfluss entzieht.</p>
+                            <p class="bottom-line"><span data-novi-id="0">Sollte das Thema für Sie besonders wichtig
+                                    sein, beraten wir Sie gerne dazu.</span></p>
+                            <p>Eine Basis-Optimierung ist <span data-novi-id="0">in allen unseren Tarifen
+                                    enthalten.</span><br>Durch größere Webseiten mit mehr Inhalten steigt unser Einfluss
+                                auf das Ranking und es lassen sich bessere Ergebnisse erzielen.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="E-Mail"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/E-Mail.jpg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">E-Mail</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-email-1"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Individuelle Geschäftsadresse</h3>
+                            </div>
+                            <p class="first-letter">Benutzen Sie beruflich eine kostenlose E-Mail-Adresse
+                                (z.&nbsp;B.&nbsp;gmx;&nbsp;web)? Vielleicht sogar eine amerikanische ohne hinreichenden
+                                Datenschutz (z.&nbsp;B.&nbsp;live; gmail)? Wahrscheinlich noch ohne Impressum im
+                                Anhang?<br>Das könnte teuer werden! Gehen Sie kein Risiko ein.</p>
+                            <p class="bottom-line">Bei uns bekommen Sie eine <span data-novi-id="0">geschäftliche
+                                    E-Mail-Adresse mit rechtlich sicherem Impressum.</span><br>Zudem können Sie diese
+                                frei wählen im Format wassiemoechten@ihredomain.de.<br>Dies macht einen professionellen
+                                Eindruck, ist sicher und das zugehörige Postfach ist werbefrei.</p>
+                            <p>Im <span data-novi-id="0">Basis-Tarif</span> bekommen Sie eine E-Mail-Adresse ohne
+                                Postfach.&nbsp;Wir richten eine Weiterleitung an Ihre private Adresse ein. Hierbei
+                                sollten Sie die Nutzung auf private Kontakte und die Pflichtangabe im Impressum
+                                beschränken.</p>
+                            <p>Im <span data-novi-id="0">Business-Tarif</span> richten wir Ihnen auch ein <span
+                                    data-novi-id="0">eigenes Postfach</span> ein, auf das Sie mit einem kostenlosen
+                                Programm zugreifen können. Mit Ihrer E-Mail-Adresse können Sie dann rechtskonform in
+                                Austausch mit Ihren Kunden treten, wobei Sie Vertrauliches niemals unverschlüsselt
+                                übertragen sollten.</p>
+                            <p>Im <span data-novi-id="0">Business-Individual-Tarif</span> können Sie <span
+                                    data-novi-id="0">mehrere E-Mail-Adressen</span> erstellen.<br>So kann z.&nbsp;B.
+                                auch jeder Ihrer Mitarbeiter davon profitieren.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Plugins"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/plugins.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Plugins</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-website"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Kontaktformular, Galerie, etc.</h3>
+                            </div>
+                            <p class="first-letter flw">Wenn man eine kleine Software in eine größere implementiert,
+                                betrachtet man diese als Plugin.</p>
+                            <p>Durch Plugins lässt sich eine Webseite um <span data-novi-id="0">weitere
+                                    Funktionen</span> erweitern.</p>
+                            <p><span data-novi-id="0">Ab dem Business-Tarif</span> bauen wir die gängigsten Plugins nach
+                                Wunsch gerne für Sie ein.</p>
+                            <p class="bottom-line">Beispiele hierfür sind:</p>
+                            <ol>
+                                <li>Kontaktformular</li>
+                                <li>Galerie</li>
+                                <li>Interaktive Karte</li>
+                                <li>Videos</li>
+                                <li>Bewertungen</li>
+                                <li>und der Cookie-Banner, welcher erst bei bestimmten Plugins notwendig wird</li>
+                            </ol>
+                            <p>Mit dem<span data-novi-id="0"> Business-Individual-Tarif</span> bauen wir Ihnen auch
+                                <span data-novi-id="0">spezielle Plugins</span> ein, die meist eine umfangreichere
+                                Betreuung erfordern.<br><br>Beispielsweise den eTermin-Terminplaner, die
+                                mobile.de-Einbindung für Autohändler,<br>sowie weitere individuelle Wünsche Ihrerseits.
+                            </p>
+                            <p>Hinweis:&nbsp;Oft sind diese speziellen Plugins mit zusätzlichen Kosten bei den
+                                jeweiligen Anbietern verbunden.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Statistik"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Statistik.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Statistik</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-analytics"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title tac">Besucherzahlen, Klick-Verhalten</h3>
+                            </div>
+                            <p class="first-letter bottom-line">Auf unserem Server läuft im Hintergrund das Programm
+                                AWStats, welches die <span data-novi-id="0">Log-Dateien des Servers
+                                    analysiert.</span><br>In den Log-Dateien sind nicht-personenbezogene Daten
+                                gespeichert, z.&nbsp;B. wann welche Seite von wo aufgerufen wurde. Dadurch lassen sich
+                                Daten ablesen, wie die ungefähre Besucherzahl in einem bestimmten Zeitraum, auf welchen
+                                Seiten die Besucher am meisten klicken und woher die Besucher kommen.</p>
+                            <p>Haben Sie Interesse an solchen Daten, können Sie jederzeit eine Übersicht bei uns
+                                beantragen.<br>Wir lassen Sie Ihnen per E-Mail zukommen und beraten Sie bei aufkommenden Fragen - <span data-novi-id="0">kostenfrei in jedem Tarif.</span>
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section><a class="anchor" id="Unternehmenslogo"></a>
+        <section class="section breadcrumbs-custom">
+            <div class="breadcrumbs-custom__aside bg-image context-dark novi-bg novi-bg-img"
+                style="background-image: url(images/Unternehmenslogo.jpeg);">
+                <div class="container">
+                    <h2 class="breadcrumbs-custom__title">Unternehmenslogo</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section padding4 bg-default novi-background bg-image text-left">
+            <div class="container">
+                <div class="row justify-content-center spacing-30">
+                    <div class="art col-sm-10">
+                        <article class="post-default text-gray-darker blog-post-wrap">
+                            <div class="tac icon-top"><i class="flaticon-image"></i></div>
+                            <div class="post-boxed-body">
+                                <h3 class="post-boxed-title hide-select tac">Aus dem Stock oder individuell</h3>
+                            </div>
+                            <p class="first-letter">Haben Sie bereits ein eigenes Unternehmenslogo, implementieren wir
+                                es in jedem Tarif für Sie.<br>Andernfalls sollten Sie überlegen, ob es nicht an der Zeit
+                                für ein Unternehmenslogo wäre.</p>
+                            <p class="bottom-line">Auf einer Webseite gibt es üblicherweise in der Navigationsleiste
+                                einen Platz, an dem ein Logo erwartet wird.</p>
+                            <p>In unserem <span data-novi-id="0">Basis-Tarif</span> würden wir Ihren Namen bzw. den
+                                Ihres Unternehmens an diesen Platz setzen.</p>
+                            <p>Beim <span data-novi-id="0">Business-Tarif ist ein Stock-Logo inklusive.</span>
+                                Dieses&nbsp;Logo dürfen Sie nicht als offizielles Unternehmenslogo registrieren, da es
+                                womöglich noch von anderen Nutzern verwendet wird.<br>Um Ihrem Unternehmen auf der
+                                Webseite Ausdruck zu verleihen, eignet es sich aber hervorragend.<br>Ein Zahnarzt könnte
+                                z.&nbsp;B. ein schönes Zahn-Logo auswählen oder ein Hausarzt einen Äskulapstab.<br>Das
+                                sieht oft besser aus, als der reine Name.&nbsp;Und machen Sie sich keine Sorgen über die
+                                Einzigartigkeit.<br>Die Wahrscheinlichkeit, dieses Logo woanders wiederzusehen, geht
+                                gegen null.</p>
+                            <p><span data-novi-id="0">Im Business-Individual-Tarif ist ein professionelles Logo unserer
+                                    Designerin inklusive.</span><br>Dieses geht nach der Mindestlaufzeit vollständig in
+                                Ihren Besitz über und der Verwendung sind keine Grenzen gesetzt.<br>Auf Wunsch können
+                                Sie es sich auch offiziell registrieren lassen.<br>Es wird voll und ganz nach Ihren
+                                Wünschen erstellt, bis Sie zufrieden sind.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="section footer-modern context-dark">
+            <div class="footer-modern__main bg-gray-3 novi-bg novi-bg-img"
+                style="background-image: linear-gradient(360deg, rgb(50, 60, 71) 3%, rgb(79, 95, 112) 100%);">
+                <div class="container">
+                    <div
+                        class="row row-50 justify-content-sm-center justify-content-md-start justify-content-lg-between">
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Pflichtbewusst</p><div><img class="fr1"
+                                src="images/Zufriedenheitsgarantie_Logo.png" loading="lazy" alt=""></div><div><img class="fr2"
+                                src="images/SSL.png" loading="lazy" alt=""></div>
+                        </div>
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Nachhaltig</p><div><img class="fr1eco"
+                                src="images/klimaneutrales_hosting.png" loading="lazy" alt=""></div><div><img class="fr2"
+                                src="images/serverstandort.png" loading="lazy" alt=""></div>
+                        </div>
+                        <div class="col-sm-6 col-md-4 col-lg-33">
+                            <p class="custom-heading-3">Rechtskonform</p><div><img class="fr1"
+                                src="images/DSGVO_konform_Logo.png" loading="lazy" alt=""></div><div><img class="fr2"
+                                src="images/erecht24.png" loading="lazy" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-default__aside bg-gray-5 novi-bg novi-bg-img">
+                <div class="container">
+                    <div class="footer-default__aside-inner">
+                        <p class="rights"><span>©&nbsp; </span><span
+                                class="copyright-year">2021</span><span>&nbsp;Webdesign Sorgenfrei &nbsp;|
+                                &nbsp;Ihre&nbsp;Webseite&nbsp;-&nbsp;Unsere&nbsp;Verantwortung</span></p>
+                        <ul class="list-separated list-inline"><a href="pdf/Fragebogen"
+                                style="      text-decoration: underline">Fragebogen</a>&nbsp; |&nbsp; <a href="pdf/AGB"
+                                style="      text-decoration: underline">AGB</a>&nbsp; |&nbsp; <a
+                                href="datenschutzerklaerung"
+                                style="      text-decoration: underline">Datenschutzerklärung</a>&nbsp;&nbsp;|&nbsp;<a
+                                href="impressum" style="      text-decoration: underline">Impressum</a>
+                            <li></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="termin-buchen-button"><a href="/#etifr" class="termin-buchen">Termin buchen</a></div>
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
